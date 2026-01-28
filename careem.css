@@ -1,0 +1,277 @@
+* {
+  box-sizing: border-box;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.careem_logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav_list ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.nav_list ul a {
+  text-decoration: none;
+}
+.video_div {
+  height: 80vh;
+  padding: 30px;
+}
+.video_div video {
+  border-radius: 10px;
+  width: 100%;
+  object-fit: cover;
+  height: 100%;
+}
+.signin {
+  background-color: rgb(0 235 121.1);
+  font-size: 12px;
+  font-weight: 500;
+  height: 28px;
+  border: none;
+  border-radius: 7px;
+  justify-content: space-between;
+}
+.feature_sec {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 15px;
+  margin-right: 15px;
+  gap: 15px;
+}
+.feature_card1 {
+  border: none;
+  height: 420px;
+  width: 320px;
+  border-radius: 15px;
+  background-color: #3837e4;
+  padding-top: 15px;
+  padding-left: 25px;
+  color: white;
+  position: relative;
+}
+.feature_card2 {
+  border: none;
+  height: 420px;
+  width: 320px;
+  border-radius: 15px;
+  background-color: #d2ffd5;
+  padding-top: 15px;
+  padding-left: 25px;
+  color: black;
+  position: relative;
+}
+.feature_card3 {
+  border: none;
+  height: 420px;
+  width: 320px;
+  border-radius: 15px;
+  background-color: #7f5ffa;
+  padding-top: 15px;
+  padding-left: 25px;
+  color: #d2ffd5;
+  position: relative;
+}
+.feature_card4 {
+  border: none;
+  height: 420px;
+  width: 320px;
+  border-radius: 15px;
+  background-color: #001942;
+  padding-top: 15px;
+  padding-left: 25px;
+  color: white;
+  position: relative;
+}
+.card_heading h2 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 54px;
+  position: relative;
+  bottom: 50px;
+}
+.card_heading h3 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: x-large;
+  position: relative;
+  bottom: 100px;
+}
+.card_list ul li {
+  list-style-type: none;
+  position: relative;
+  bottom: 100px;
+  right: 40px;
+}
+.card_list img {
+  position: relative;
+  top: 7px;
+}
+.icons {
+  filter: brightness(0) invert(50);
+}
+.slide_div {
+  background-color: rgb(15, 144, 15);
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 1.5rem;
+  position: relative;
+}
+.slide_image {
+  color: white;
+  position: relative;
+  left: 50px;
+  top: 30px;
+}
+.slide_picture img {
+  position: relative;
+  right: 20px;
+  top: 20px;
+}
+.about_div {
+  display: flex;
+  justify-content: space-between;
+}
+.about_image img {
+  padding-top: 100px;
+  padding-right: 80px;
+
+}
+.about_heading {
+  padding-top: 100px;
+  padding-left: 70px;
+
+  max-width: 370px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.about_heading button {
+  background-color: rgb(0 235 121);
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  height: 28px;
+}
+.captains_div {
+  position: relative;
+  top: 100px;
+  display: flex;
+  justify-content: space-between;
+  background-color: aquamarine;
+  height: 500px;
+}
+
+.captain_image img {
+  position: relative;
+  top: 100px;
+  left: 50px;
+}
+.captains_heading {
+  padding-top: 100px;
+  padding-right: 70px;
+  max-width: 370px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.captains_heading button {
+  background-color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  height: 29px;
+  color: black;
+}
+
+.engineering_div {
+  margin-top: 170px;
+  display: flex;
+  justify-content: space-between;
+}
+.social_div {
+
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+.blog_container {
+  background-color: aquamarine;
+
+}
+.blog_heading {
+  display: flex;
+  justify-content: space-between;
+}
+.blog_h2 h2 {
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 750;
+  padding-top: 65px;
+  padding-left: 70px;
+ 
+}
+.blog_all {
+  display: flex;
+  align-items: center;
+  padding-top: 65px;
+  padding-right: 60px;
+  
+  gap: 15px;
+}
+.blog_all p {
+  font-size: 22px;
+}
+.blog_div {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px;
+  gap: 20px;
+}
+.blog_image img {
+  border: none;
+  border-radius: 30px;
+  margin-right: 30px;
+}
+.blog_content h3 {
+  font-size: 22px;
+  line-height: 30px;
+  max-width: 300px;
+  text-align: justify;
+}
+.blog_content p {
+  max-width: 300px;
+  padding-top: 15px;
+ 
+
+}
+
+.blog_content button{
+   background-color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  height: 29px;
+  color: black;
+}
+
+.footer_1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+}
+.careem_img img{
+  position: relative;
+  bottom: 35px;
+
+}
+.google img{
+  position: relative;
+  bottom: 10px;
+}
